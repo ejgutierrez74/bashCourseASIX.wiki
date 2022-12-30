@@ -77,15 +77,22 @@ Nota:
 
 ## 4 - VSCode instalar las extensiones:
 
-    * Bash IDE 
-*     Shell Check 
-*     Bash Debug ?
+* Bash IDE 
+* Shell Check 
+* Bash Debug ?
 
-## 5 - Crear una carpeta en el sistema y poner el script: test.sh
+## 5 - Crear una carpeta en el sistema y poner el script: testexample.sh
+
+![imagen](https://user-images.githubusercontent.com/11474846/210105316-272ad403-57d0-424e-8a63-ee931afdb149.png)
+
 
 ## 6 - Abrir el proyecto con VSCode.
 
 ![imagen](https://user-images.githubusercontent.com/11474846/210105087-206178e7-b844-4f55-a888-779009b62389.png)
 
-## 7 - Abrir fichero test.sh y ejecturar. CTRL + F5
+## 7 - Abrir fichero testexample.sh y ejecturar. CTRL + F5
+
+Señalas el script a ejecutar:
+
+![imagen](https://user-images.githubusercontent.com/11474846/210105415-f46db5d7-e650-4f5d-be32-70f17204c315.png)
 
