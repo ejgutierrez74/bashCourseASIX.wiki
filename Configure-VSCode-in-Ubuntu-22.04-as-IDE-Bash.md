@@ -12,11 +12,13 @@ Si te sale error no existe o version anterior a 14, debemos instalar:
 
     curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 
-This will install the nvm script to your user account. To use it, you must first source your .bashrc file:
+Esta instrucción instalarà el script para gestionar nvm en nuestra cuenta de usuario. Para poder utilizarlo debemos ejectutar el codigo de .bashrc, primero :
 
     $ source ~/.bashrc
 
-( a mi no me funciono y tuve que salir/entrar en el sistema, mejor hacer reboot) Now, you can ask NVM which versions of Node are available:
+( a mi no me funciono y tuve que salir/entrar en el sistema, mejor hacer reboot) 
+
+Ahora podemos preguntar NVM que versiones de Node estan disponibles: 
 
     $ nvm list-remote
 
