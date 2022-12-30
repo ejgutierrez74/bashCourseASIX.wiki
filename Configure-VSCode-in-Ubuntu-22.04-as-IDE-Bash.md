@@ -63,7 +63,11 @@ Nota:
     Si no teniais ningun nodejs instalado este tutorial os deberia funcionar.
     Si teneiais ya una version instalda os podria dar conflictos por lo que recomiendo_
 
-    sudo apt purge nodejs sudo apt purge nodejs-doc sudo apt purge libnode72:amd64 sudo apt autoremove sudo apt update
+    sudo apt purge nodejs 
+    sudo apt purge nodejs-doc 
+    sudo apt purge libnode72:amd64 
+    sudo apt autoremove 
+    sudo apt update
 
      y volver hacer el proceso del punto 2
 
@@ -73,10 +77,15 @@ Nota:
 
 ## 4 - VSCode instalar las extensiones:
 
-    Bash IDE Shell Check Bash Debug ?
+    * Bash IDE 
+*     Shell Check 
+*     Bash Debug ?
 
 ## 5 - Crear una carpeta en el sistema y poner el script: test.sh
 
 ## 6 - Abrir el proyecto con VSCode.
 
-## 7 - Abrir fichero test.sh y ejecturar.
+![imagen](https://user-images.githubusercontent.com/11474846/210105087-206178e7-b844-4f55-a888-779009b62389.png)
+
+## 7 - Abrir fichero test.sh y ejecturar. CTRL + F5
+
