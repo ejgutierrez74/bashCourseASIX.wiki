@@ -1,5 +1,6 @@
-1 - Instalar VSCode/VsCodium en Ubuntu 22.04
-2 - Si no tienes nodejs instalado version > 14, lo instalas:
+## 1 - Instalar VSCode/VsCodium en Ubuntu 22.04
+
+## 2 - Si no tienes nodejs instalado version > 14, lo instalas:
 
 Para funcionar como prerequisito se necesita version nodejs >14, pero Ubuntu 22.04 viene con la version 12.22, por lo que nos hemos de buscar la vida, para tener una versión mas reciente.
 
@@ -64,16 +65,16 @@ Nota:
 
      y volver hacer el proceso del punto 2
 
-3 - Instalar el bash server:
+## 3 - Instalar el bash server:
 
     $ sudo npm i -g bash-language-server
 
-4 - VSCode instalar las extensiones:
+## 4 - VSCode instalar las extensiones:
 
     Bash IDE Shell Check Bash Debug ?
 
-5 - Crear una carpeta en el sistema y poner el script: test.sh
+## 5 - Crear una carpeta en el sistema y poner el script: test.sh
 
-6 - Abrir el proyecto con VSCode.
+## 6 - Abrir el proyecto con VSCode.
 
-7 - Abrir fichero test.sh y ejecturar.
+## 7 - Abrir fichero test.sh y ejecturar.
